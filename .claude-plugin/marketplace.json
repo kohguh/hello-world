@@ -1,0 +1,13 @@
+{
+  "name": "claude-plugins-official",
+  "owner": {
+    "name": "kohguh"
+  },
+  "plugins": [
+    {
+      "name": "hello-world-plugin",
+      "source": "./plugins/hello-world-plugin",
+      "description": "A simple hello world example plugin"
+    }
+  ]
+}
