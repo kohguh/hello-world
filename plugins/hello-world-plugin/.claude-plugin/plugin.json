@@ -1,0 +1,8 @@
+{
+  "name": "hello-world-plugin",
+  "description": "A simple hello world example plugin",
+  "version": "1.0.0",
+  "author": {
+    "name": "kohguh"
+  }
+}
